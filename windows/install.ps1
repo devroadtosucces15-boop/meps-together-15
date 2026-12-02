@@ -126,6 +126,13 @@ Then, in chiaki-ng (opening now), your only steps are:
 Plug in or pair your DualSense any time. Re-run this installer later to update.
 '@
 
+# Optional: ping the console owner for the Link Device code (only if they sent a notify.conf).
+$notifyConf = Join-Path (Split-Path -Parent $Here) 'notify.conf'
+if ((Test-Path $notifyConf) -and -not $DryRun -and [Environment]::UserInteractive) {
+    $ans = Read-Host 'Need the PS5 link code from the owner? Send them a notification now? [y/N]'
+    if ($ans -match '^[yY]') { try { & (Join-Path $Here 'bin\ask-owner-for-code.ps1') } catch { Write-Host 'Could not send the notification; ask the owner directly.' } }
+}
+
 if (-not $NoLaunch) {
     if ($DryRun) { Write-Host '+ launch chiaki-ng' }
     else { & (Join-Path $Here 'bin\ps5-remoteplay.ps1') }

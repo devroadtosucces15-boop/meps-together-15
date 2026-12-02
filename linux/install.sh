@@ -120,6 +120,12 @@ Then, in chiaki-ng (opening now), your only steps are:
 Plug in or pair your DualSense any time. Re-run ./install.sh later to update.
 EOF
 
+# Optional: ping the console owner for the Link Device code (only if they sent a notify.conf).
+if [ -f "$HERE/../notify.conf" ] && [ -t 0 ] && [ "$DRY" = 0 ]; then
+  read -r -p "Need the PS5 link code from the owner? Send them a notification now? [y/N] " ans || ans=n
+  if [ "$ans" = "y" ] || [ "$ans" = "Y" ]; then bash "$HERE/bin/ask-owner-for-code.sh" || true; fi
+fi
+
 if [ "$LAUNCH" = 1 ]; then
   if [ "$DRY" = 1 ]; then
     echo "+ flatpak run $APP_ID (detached)"

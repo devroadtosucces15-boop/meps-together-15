@@ -7,3 +7,6 @@ Chiaki.conf.*
 *.key
 *.token
 __pycache__/
+
+# Owner-only notification settings (private)
+notify.conf

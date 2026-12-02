@@ -1,0 +1,4 @@
+# Owner-only setup. Copy to notify.conf (that file is never committed) and fill it in.
+# Then send notify.conf privately to whoever you want to be able to ping you.
+NTFY_TOPIC=put-a-long-random-name-here
+# NTFY_SERVER=https://ntfy.sh

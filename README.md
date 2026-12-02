@@ -39,6 +39,8 @@ needs the PlayStation login; EA and other game accounts are already on the PS5.
 
 Re-run the same command any time to update. Use `--no-launch` / `-NoLaunch` to skip opening the app.
 
+Console owner: [get pinged when someone needs the link code](docs/OWNER_NOTIFY.md)
+
 More: [controller](docs/CONTROLLER.md) · [register a console](docs/REGISTER.md) · [network](docs/NETWORK.md)
 
 ## What each installer does

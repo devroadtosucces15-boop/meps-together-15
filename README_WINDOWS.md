@@ -86,6 +86,8 @@ In the chiaki-ng window that opened (or start "chiaki-ng" from the Start menu):
    login. EA or game accounts are never asked for.
 4. Type the 8-digit code when asked and confirm.
 
+> **Can't get the code yourself?** If the owner sent you a `notify.conf` file, put it in this folder (next to `install.cmd`) and run `powershell -ExecutionPolicy Bypass -File .\windows\bin\ask-owner-for-code.ps1`. It sends them a push notification asking for your link code. Otherwise just message them.
+
 Your keys and login stay only on your PC (chiaki-ng's own settings). Never share them.
 
 ## 7. Play
