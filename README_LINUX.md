@@ -17,14 +17,14 @@ Pick one.
 
 **A. With git**
 ```bash
-git clone https://github.com/OWNER/meps-together-15.git
+git clone https://github.com/devroadtosucces15-boop/meps-together-15.git
 cd meps-together-15
 ```
 **B. Without git**: on the repo page click **Code > Download ZIP**, unzip it, then
 ```bash
 cd ~/Downloads/meps-together-15-main      # use the folder you unzipped
 ```
-(`OWNER` is the GitHub username of whoever shared the repo with you.)
+(The repo owner is `devroadtosucces15-boop`.)
 
 ## 2. Run the installer (one command)
 

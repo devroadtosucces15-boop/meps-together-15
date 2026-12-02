@@ -20,12 +20,12 @@ Pick one.
 
 **A. With git**
 ```powershell
-git clone https://github.com/OWNER/meps-together-15.git
+git clone https://github.com/devroadtosucces15-boop/meps-together-15.git
 cd meps-together-15
 ```
 **B. Without git**: on the repo page click **Code > Download ZIP**. Right-click the
 ZIP, **Extract All**, and open the extracted folder.
-(`OWNER` is the GitHub username of whoever shared the repo with you.)
+(The repo owner is `devroadtosucces15-boop`.)
 
 ## 2. Run the installer (one command)
 
