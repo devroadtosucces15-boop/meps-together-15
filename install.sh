@@ -3,7 +3,7 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 case "$(uname -s)" in
-  Linux)  exec "$HERE/linux/install.sh" "$@" ;;
+  Linux)  exec bash "$HERE/linux/install.sh" "$@" ;;
   MINGW*|MSYS*|CYGWIN*)
     echo "This looks like Windows. Run install.cmd (double-click) or, in PowerShell:" >&2
     echo "  powershell -ExecutionPolicy Bypass -File .\\install.ps1" >&2

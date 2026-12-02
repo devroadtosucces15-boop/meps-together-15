@@ -102,7 +102,7 @@ fi
 
 # 5. Health check (never fails the install)
 say "Health check"
-if [ "$DRY" = 1 ]; then echo "+ $HERE/bin/doctor.sh"; else "$HERE/bin/doctor.sh" || true; fi
+if [ "$DRY" = 1 ]; then echo "+ $HERE/bin/doctor.sh"; else bash "$HERE/bin/doctor.sh" || true; fi
 
 # 6. Hand over to the human: open the app so the only thing left is the sign-in.
 say "Almost done"
