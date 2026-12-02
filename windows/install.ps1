@@ -123,6 +123,9 @@ Then, in chiaki-ng (opening now), your only steps are:
   5. In chiaki-ng Settings make sure Disable Video and Disable Audio are OFF, so the
      stream shows and plays here at full quality (doctor.ps1 warns if they are on).
 (Remote Play only needs the PlayStation login. EA/game accounts are already on the PS5.)
+
+Can't read the link code yourself? Send the console owner this message:
+  "Ready to register my PS5 Remote Play. Please sign in as my profile on the PS5, open Settings > System > Remote Play > Link Device, and tell me the 8-digit code (it expires in a few minutes)."
 Plug in or pair your DualSense any time. Re-run this installer later to update.
 '@
 

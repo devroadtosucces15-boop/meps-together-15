@@ -117,6 +117,9 @@ Then, in chiaki-ng (opening now), your only steps are:
   2. Sign in to your PlayStation account when the sign-in window opens.
   3. On the PS5: Settings > System > Remote Play > Link Device, and type the code shown.
 (Remote Play only needs the PlayStation login. EA/game accounts are already on the PS5.)
+
+Can't read the link code yourself? Send the console owner this message:
+  "Ready to register my PS5 Remote Play. Please sign in as my profile on the PS5, open Settings > System > Remote Play > Link Device, and tell me the 8-digit code (it expires in a few minutes)."
 Plug in or pair your DualSense any time. Re-run ./install.sh later to update.
 EOF
 

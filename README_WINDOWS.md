@@ -86,7 +86,12 @@ In the chiaki-ng window that opened (or start "chiaki-ng" from the Start menu):
    login. EA or game accounts are never asked for.
 4. Type the 8-digit code when asked and confirm.
 
-> **Can't get the code yourself?** If the owner sent you a `notify.conf` file, put it in this folder (next to `install.cmd`) and run `powershell -ExecutionPolicy Bypass -File .\windows\bin\ask-owner-for-code.ps1`. It sends them a push notification asking for your link code. Otherwise just message them.
+> **Can't read the code yourself?** Send the console owner this message (text, chat, anything):
+>
+> *"Ready to register my PS5 Remote Play. Please sign in as my profile on the PS5, open Settings > System > Remote Play > Link Device, and tell me the 8-digit code (it expires in a few minutes)."*
+>
+> They sign in as your profile on the PS5 and read you the code. Nothing to install.
+> (Owners who want a phone notification instead: [docs/OWNER_NOTIFY.md](docs/OWNER_NOTIFY.md), optional.)
 
 Your keys and login stay only on your PC (chiaki-ng's own settings). Never share them.
 
