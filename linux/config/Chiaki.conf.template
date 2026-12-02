@@ -1,0 +1,15 @@
+[General]
+version=2
+
+[settings]
+remote_play_ask=false
+audio_video_disabled=0
+resolution_local_ps5=1080p
+resolution_remote_ps5=1080p
+fps_local_ps5=60
+fps_remote_ps5=60
+bitrate_local_ps5=50000
+bitrate_remote_ps5=0
+codec_local_ps5=h265
+codec_remote_ps5=h265
+add_steam_shortcut_ask=false

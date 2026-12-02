@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Starts chiaki-ng. Extra arguments are passed through, e.g.:
+#   ps5-remoteplay stream "<console nickname>" <console-ip>
+exec flatpak run io.github.streetpea.Chiaki4deck "$@"

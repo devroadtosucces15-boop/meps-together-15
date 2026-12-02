@@ -1,0 +1,9 @@
+# Never commit app data: it contains console keys and PSN tokens.
+Chiaki.conf
+Chiaki.conf.*
+!**/Chiaki.conf.template
+*.log
+.env
+*.key
+*.token
+__pycache__/
