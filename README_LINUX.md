@@ -74,6 +74,10 @@ In the chiaki-ng window that opened (or start "chiaki-ng" from your app menu):
    login. EA or game accounts are never asked for.
 4. Type the 8-digit code when asked and confirm.
 
+> **Try this first (may skip the code):** after you sign in to PlayStation inside chiaki-ng, look at your
+> console's tile. If it says **Automatic Registration Available**, click it and choose **Yes**. It registers
+> itself with no link code and no help from the owner. If the label isn't there, use the code steps above/below.
+
 > **Can't read the code yourself?** Send the console owner this message (text, chat, anything):
 >
 > *"Ready to register my PS5 Remote Play. Please sign in as my profile on the PS5, open Settings > System > Remote Play > Link Device, and tell me the 8-digit code (it expires in a few minutes)."*

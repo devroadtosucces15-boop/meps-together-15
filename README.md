@@ -8,6 +8,10 @@ The installer handles the PC side. The parts that need **your own account or
 console** (PSN sign-in, the PS5's link code) you do yourself inside the app.
 They are never stored in this repo.
 
+> **Already use Sony's own PS Remote Play app on Windows or Mac?** If it already works for you with your
+> controller, you may not need this kit at all. This kit installs chiaki-ng instead, a separate app that needs
+> its own one-time registration (the two apps can't share it).
+
 ## Step-by-step guides
 
 - **Windows:** [README_WINDOWS.md](README_WINDOWS.md)
